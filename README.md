@@ -13,8 +13,8 @@
 ---
 
 ### 🌐 Connect with me
-<!--  ضعي هنا روابط السوشيال ميديا الخاصة بك -->
-[🔗 Website]() &nbsp;|&nbsp; [💼 LinkedIn]() &nbsp;|&nbsp; [🐦 Twitter]() &nbsp;|&nbsp; [📸 Instagram]()  
+ 
+[🔗 Website]() &nbsp;|&nbsp; [💼 LinkedIn]() &nbsp;|&nbsp; [🐦 Twitter](https://x.com/shkrye?s=21&t=S9ivQF446Y1AtGBDsbu-ag) &nbsp;|&nbsp; [📸 Instagram](https://www.instagram.com/shaki._.21?igsh=MWo2M2kyZ2Z4OGxleg%3D%3D&utm_source=qr)  
 
 ---
 
