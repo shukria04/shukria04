@@ -14,7 +14,7 @@
 
 ### 🌐 Connect with me
  
-[🔗 Website]() &nbsp;|&nbsp; [💼 LinkedIn]() &nbsp;|&nbsp; [🐦 Twitter](https://x.com/shkrye?s=21&t=S9ivQF446Y1AtGBDsbu-ag) &nbsp;|&nbsp; [📸 Instagram](https://www.instagram.com/shaki._.21?igsh=MWo2M2kyZ2Z4OGxleg%3D%3D&utm_source=qr)  
+[🔗 Website](file:///C:/Users/shukr%C4%B1a/Desktop/uni%201.%20yil/2.%20donem/web/Shukria_Sardani_235511086/index.html) &nbsp;|&nbsp; [💼 LinkedIn](https://www.linkedin.com/in/shukria-sardani-194255283?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app) &nbsp;|&nbsp; [🐦 Twitter](https://x.com/shkrye?s=21&t=S9ivQF446Y1AtGBDsbu-ag) &nbsp;|&nbsp; [📸 Instagram](https://www.instagram.com/shaki._.21?igsh=MWo2M2kyZ2Z4OGxleg%3D%3D&utm_source=qr)  
 
 ---
 
